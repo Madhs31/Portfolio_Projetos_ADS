@@ -1,4 +1,3 @@
-
 # 🧠 MindDoc Analyzer | API 2º Semestre — FATEC
 
 🔗 **Repositório do Projeto (Equipe):** [Acessar GitHub](https://github.com/equipeAdalove/API-SEMESTRE2)
@@ -12,6 +11,14 @@ A solução utiliza modelos de linguagem para apoiar a identificação de sintom
 ## 🏢 Parceiro de Negócios (Cliente)
 
 O projeto foi desenvolvido em parceria com a FATEC São José dos Campos, sob responsabilidade do professor **Giuliano Bertoti** pelo levantamento dos requisitos. O desafio envolveu a construção de uma aplicação Java integrada a banco de dados relacional e modelos de IA locais.
+
+## ⚠️ Problema e Desafios
+
+No contexto de hospitais psiquiátricos e clínicas de psicologia, os relatórios clínicos podem reunir informações extensas sobre sintomas, diagnósticos e respostas a tratamentos. A identificação e a organização manual desses dados demandam tempo de leitura e análise, dificultando a localização de informações relevantes e a consulta posterior aos registros.
+
+O desafio apresentado consistiu em transformar informações presentes nos documentos em registros estruturados, de modo a facilitar sua organização, armazenamento e recuperação. A necessidade não se restringia à extração do texto, mas também à identificação das informações de interesse e à disponibilização de mecanismos para sua consulta e correção.
+
+Considerando a natureza sensível dos dados clínicos, outro aspecto relevante foi reduzir a dependência do envio de informações a serviços externos, sem dispensar os cuidados com acesso e armazenamento. Além disso, os resultados produzidos por modelos de linguagem podem apresentar inconsistências, tornando indispensável a possibilidade de revisão humana. A solução deveria, assim, apoiar a organização documental, sem substituir a avaliação dos profissionais de saúde.
 
 ## 🚀 Funcionalidades e Demonstração
 

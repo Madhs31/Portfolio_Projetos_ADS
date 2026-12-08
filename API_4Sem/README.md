@@ -2,8 +2,6 @@
 
 🔗 **Repositório do Projeto (Equipe):** [Acessar GitHub](https://github.com/equipeAdalove/API-SEMESTRE4)
 
-> 🎓 **Projeto de destaque do meu Trabalho de Graduação II (TG2).**
-
 ## 📌 Sobre o Projeto
 
 O **AdaTech** é uma aplicação web desenvolvida durante o quarto semestre de ADS para apoiar a automação da elaboração da instrução de registro aduaneiro.

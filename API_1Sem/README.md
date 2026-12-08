@@ -1,4 +1,3 @@
-
 # 🎯 Aprenda Scrum | API 1º Semestre — FATEC
 
 🔗 **Repositório do Projeto (Equipe):** [Acessar GitHub](https://github.com/equipeAdalove/API-SEMESTRE1)
@@ -10,6 +9,14 @@ O **Aprenda Scrum** é uma aplicação web interativa e gamificada desenvolvida 
 ## 🏢 Parceiro de Negócios (Cliente)
 
 O desafio foi proposto pela própria FATEC São José dos Campos, tendo como responsável pelos requisitos o professor **Antonio Egydio**. O desenvolvimento ocorreu em contexto acadêmico, com aplicação prática do Scrum na organização do trabalho da equipe.
+
+## ⚠️ Problema e Desafios
+
+O problema apresentado pela FATEC estava relacionado à necessidade de facilitar a compreensão do Scrum por estudantes e profissionais iniciantes. O framework reúne diferentes conceitos, como pilares, valores, responsabilidades, eventos e artefatos, cuja compreensão exige não apenas conhecer suas definições, mas também entender como esses elementos se relacionam na organização do trabalho de uma equipe.
+
+Quando esses conteúdos são estudados de forma isolada, pode ser mais difícil compreender a aplicação prática do Scrum e a relação entre seus componentes. O desafio consistiu, portanto, em organizar o conteúdo educacional de maneira clara e acessível, favorecendo a aprendizagem e a associação entre os conceitos teóricos e sua utilização no desenvolvimento de projetos.
+
+Também era necessário oferecer uma experiência de aprendizagem interativa, com navegação intuitiva entre os módulos e acesso adequado por computadores e dispositivos móveis. A proposta buscou atender a essas necessidades por meio de recursos educacionais e gamificação, considerando um público que ainda não possui conhecimentos aprofundados sobre o framework.
 
 ## 🚀 Funcionalidades e Demonstração
 

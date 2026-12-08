@@ -1,4 +1,3 @@
-
 # 💬 SyncDesk | API 5º Semestre — FATEC
 
 🔗 **Repositório do Projeto (Equipe):** [Acessar GitHub](https://github.com/Titus-System/SyncDesk)
@@ -16,6 +15,14 @@ A plataforma reúne uma **aplicação mobile para solicitantes** e uma **interfa
 O projeto foi desenvolvido a partir de um desafio proposto pela **Pro4Tech**, representada por **Larissa Souza e Rafael Monteiro**.
 
 A proposta busca melhorar a organização do suporte, a experiência dos solicitantes e o acompanhamento gerencial dos atendimentos, reunindo informações e ferramentas em um ambiente integrado.
+
+## ⚠️ Problema e Desafios
+
+A organização do atendimento ao cliente torna-se mais complexa quando as informações das solicitações e o histórico das interações não estão reunidos em um ambiente integrado. A utilização de diferentes canais e ferramentas pode dificultar a localização de mensagens anteriores, a compreensão do contexto das demandas e o acompanhamento da situação de cada chamado.
+
+O desafio apresentado pela Pro4Tech envolveu centralizar a comunicação e a gestão dos atendimentos, contemplando desde a identificação inicial da necessidade do solicitante até o encaminhamento e o encerramento da demanda. Sem um fluxo estruturado, pode haver dificuldades para identificar o responsável pelo atendimento, acompanhar mudanças de status e manter a continuidade das interações quando uma solicitação é encaminhada.
+
+Também era necessário atender às diferentes necessidades dos solicitantes, atendentes e administradores. Enquanto os solicitantes precisavam de meios para comunicar suas demandas e acompanhar o atendimento, os responsáveis pelo suporte necessitavam de recursos para organizar as solicitações, consultar o histórico e acompanhar os indicadores da operação. A proposta buscou reunir essas atividades em aplicações integradas, com triagem, comunicação em tempo real e acompanhamento do ciclo de vida dos chamados.
 
 ## 🚀 Funcionalidades e Demonstração
 

@@ -1,4 +1,3 @@
-
 # 📈 AdaTrade | API 3º Semestre — FATEC
 
 🔗 **Repositório do Projeto (Equipe):** [Acessar GitHub](https://github.com/equipeAdalove/API-SEMESTRE3)
@@ -18,6 +17,14 @@ O projeto foi desenvolvido em parceria com a **FATEC São José dos Campos — P
 O desafio consistiu em organizar grandes volumes de dados de comércio exterior e apresentá-los de forma acessível em uma aplicação web, permitindo que estudantes, professores e demais interessados consultassem indicadores relacionados às operações comerciais dos estados brasileiros.
 
 A proposta buscou integrar conhecimentos de tecnologia e logística, utilizando recursos computacionais para facilitar a análise e a interpretação dos dados.
+
+## ⚠️ Problema e Desafios
+
+As bases públicas de comércio exterior disponibilizadas pelo Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) apresentam um grande volume de registros, organizados segundo diferentes dimensões, como período, unidade federativa, produto, classificação fiscal e modal de transporte. Embora essas informações estejam disponíveis, sua consulta e interpretação podem exigir etapas manuais de tratamento, organização e seleção dos dados.
+
+Essa dificuldade limita a exploração dos indicadores por usuários que desejam acompanhar o desempenho comercial dos estados brasileiros, identificar tendências históricas ou comparar operações de importação e exportação sem manipular diretamente as bases originais. A análise de informações por região e período também exige que os registros sejam organizados de maneira consistente, permitindo relacionar os critérios de consulta aos resultados apresentados.
+
+O desafio proposto pelo professor Marcus Nascimento consistiu em disponibilizar um ambiente integrado que tornasse essas informações acessíveis e compreensíveis. Para isso, era necessário tratar e estruturar os dados, permitir consultas por diferentes filtros e apresentar os resultados em indicadores, gráficos e representações geográficas, facilitando a interpretação das informações de comércio exterior.
 
 ## 🚀 Funcionalidades e Demonstração
 

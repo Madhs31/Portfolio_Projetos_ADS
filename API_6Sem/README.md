@@ -1,4 +1,3 @@
-
 # 🧠 Synapse | API 6º Semestre — FATEC
 
 🔗 **Repositório do Projeto (Equipe):** [Acessar GitHub](https://github.com/Titus-System/synapse)
@@ -16,6 +15,8 @@ A proposta busca facilitar a definição de regras, a análise de cenários e a 
 ## 🏢 Parceiro de Negócios (Cliente)
 
 O projeto foi desenvolvido a partir de um desafio proposto pela **Dom Rock**, representada por **Luiz Otavio e Andre Almeida**.
+
+## ⚠️ Problema e Desafios
 
 O desafio está relacionado à dificuldade de registrar, organizar e manter regras de negócio corporativas que sofrem alterações frequentes, especialmente aquelas associadas ao comissionamento de vendas, às campanhas de incentivo e às políticas comerciais.
 

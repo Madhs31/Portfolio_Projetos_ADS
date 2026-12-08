@@ -1,4 +1,3 @@
-
 # 📦 AdaTech | API 4º Semestre — FATEC
 
 🔗 **Repositório do Projeto (Equipe):** [Acessar GitHub](https://github.com/equipeAdalove/API-SEMESTRE4)
@@ -18,6 +17,14 @@ O objetivo é reduzir o esforço manual na organização das informações aduan
 O desafio foi proposto pela **TecSys**, representada por **Creonice Honório**, empresa que atua com soluções de gestão logística e processos aduaneiros.
 
 A demanda envolveu facilitar a identificação e organização de dados como Part-Number, NCM, descrição, fabricante, origem e endereço do fabricante, incorporando automação e inteligência artificial ao fluxo de trabalho.
+
+## ⚠️ Problema e Desafios
+
+A elaboração da instrução de registro aduaneiro envolve a identificação e a organização de informações sobre os produtos comercializados em operações internacionais, incluindo Part-Numbers, descrições, classificação fiscal, fabricante, origem e endereço do fabricante. O tratamento manual desses dados, a partir dos documentos disponíveis, pode demandar esforço operacional e favorecer inconsistências, retrabalho e dificuldades de conferência.
+
+Um dos aspectos mais relevantes do processo é a identificação da Nomenclatura Comum do Mercosul (NCM), utilizada para classificar mercadorias. A associação entre os códigos dos produtos, suas características e a classificação fiscal exige atenção, uma vez que a identificação do Part-Number, isoladamente, não garante a disponibilidade de todas as informações necessárias à elaboração da instrução.
+
+O desafio apresentado pela TecSys consistiu em apoiar a extração e a organização desses dados, reduzindo o esforço manual sem eliminar a necessidade de conferência pelos operadores. Como as informações sugeridas por modelos de inteligência artificial podem apresentar inconsistências, era necessário permitir a revisão e a correção dos resultados antes da geração das planilhas finais, preservando a participação humana no fluxo aduaneiro.
 
 ## 🚀 Funcionalidades e Demonstração
 

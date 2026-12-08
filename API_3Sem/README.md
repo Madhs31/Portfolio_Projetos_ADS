@@ -2,6 +2,8 @@
 
 🔗 **Repositório do Projeto (Equipe):** [Acessar GitHub](https://github.com/equipeAdalove/API-SEMESTRE3)
 
+> 🎓 **Projeto de destaque do meu Trabalho de Graduação II (TG2).**
+
 ## 📌 Sobre o Projeto
 
 O **AdaTrade** é uma plataforma web desenvolvida durante o terceiro semestre de Análise e Desenvolvimento de Sistemas (ADS) da FATEC São José dos Campos, com o objetivo de organizar, analisar e apresentar dados de importação e exportação dos estados brasileiros.
